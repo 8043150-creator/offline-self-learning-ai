@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Offline Self-Learning AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🧠 Offline Self-Learning AI</h1>
+      <span id="status" class="badge loading">Initializing...</span>
+    </header>
+
+    <div id="chat-box"></div>
+
+    <div class="input-area">
+      <input type="text" id="user-input" placeholder="Waiting for AI brain to load..." disabled />
+      <button id="send-btn" disabled>Send</button>
+    </div>
+
+    <div class="memory-panel">
+      <div class="memory-header">
+        <strong>Learned Memories (Saved Offline):</strong>
+        <button id="clear-mem" class="small-btn">Wipe Memory</button>
+      </div>
+      <ul id="memory-list"></ul>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
